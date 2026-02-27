@@ -26,13 +26,20 @@
             {
               "type": "extension",
               "name": "stt",
-              "addon": "deepgram_asr_python",
+              "addon": "speechmatics_preview_asr_python",
               "extension_group": "stt",
               "property": {
                 "params": {
-                  "api_key": "${env:DEEPGRAM_API_KEY}",
-                  "language": "en-US",
-                  "model": "nova-3"
+                  "key": "${env:SPEECHMATICS_API_KEY}",
+                  "uri": "wss://preview.rt.speechmatics.com/v2/agent/smart",
+                  "language": "en",
+                  "sample_rate": 16000,
+                  "encoding": "pcm_s16le",
+                  "enable_partials": true,
+                  "operating_point": "enhanced",
+                  "max_delay": 0.5,
+                  "max_delay_mode": "flexible",
+                  "end_of_utterance_silence_trigger": 0.5
                 }
               }
             },
@@ -56,15 +63,14 @@
             {
               "type": "extension",
               "name": "tts",
-              "addon": "elevenlabs_tts2_python",
+              "addon": "speechmatics_preview_tts_python",
               "extension_group": "tts",
               "property": {
                 "dump": false,
                 "dump_path": "./",
                 "params": {
-                  "key": "${env:ELEVENLABS_TTS_KEY}",
-                  "model_id": "eleven_multilingual_v2",
-                  "voice_id": "pNInz6obpgDQGcFmaJgB",
+                  "api_key": "${env:SPEECHMATICS_API_KEY}",
+                  "url": "https://preview.tts.speechmatics.com/generate/jack",
                   "output_format": "pcm_16000"
                 }
               }

@@ -64,6 +64,9 @@
       "path": "../../../ten_packages/extension/speechmatics_asr_python"
     },
     {
+      "path": "../../../ten_packages/extension/speechmatics_preview_asr_python"
+    },
+    {
       "path": "../../../ten_packages/extension/tencent_asr_python"
     },
     {
@@ -134,6 +137,9 @@
     },
     {
       "path": "../../../ten_packages/extension/sarvam_http_tts"
+    },
+    {
+      "path": "../../../ten_packages/extension/speechmatics_preview_tts_python"
     },
     {
       "path": "../../../ten_packages/extension/stepfun_tts_python"

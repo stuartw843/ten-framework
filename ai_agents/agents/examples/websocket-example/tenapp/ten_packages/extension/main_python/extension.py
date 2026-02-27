@@ -19,7 +19,7 @@ from .agent.events import (
     UserJoinedEvent,
     UserLeftEvent,
 )
-from .helper import _send_cmd, _send_data, parse_sentences
+from .helper import _send_data, parse_sentences
 from .config import MainControlConfig  # assume extracted from your base model
 
 import uuid
@@ -209,5 +209,4 @@ class MainControlExtension(AsyncExtension):
         await _send_data(
             self.ten_env, "tts_flush", "tts", {"flush_id": str(uuid.uuid4())}
         )
-        await _send_cmd(self.ten_env, "flush", "agora_rtc")
         self.ten_env.log_info("[MainControlExtension] Interrupt signal sent")

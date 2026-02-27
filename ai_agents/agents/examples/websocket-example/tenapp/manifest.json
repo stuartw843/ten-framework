@@ -53,9 +53,6 @@
       "path": "../../../ten_packages/extension/soniox_asr_python"
     },
     {
-      "path": "../../../ten_packages/extension/speechmatics_asr_python"
-    },
-    {
       "path": "../../../ten_packages/extension/tencent_asr_python"
     },
     {

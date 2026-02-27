@@ -1,6 +1,6 @@
 # Voice Assistant
 
-A comprehensive voice assistant with real-time conversation capabilities using Agora RTC, Deepgram STT, OpenAI LLM, and ElevenLabs TTS.
+A comprehensive voice assistant with real-time conversation capabilities using Agora RTC, Speechmatics Preview STT/TTS, and OpenAI LLM.
 
 ## Features
 
@@ -13,14 +13,11 @@ A comprehensive voice assistant with real-time conversation capabilities using A
 1. **Agora Account**: Get credentials from [Agora Console](https://console.agora.io/)
    - `AGORA_APP_ID` - Your Agora App ID (required)
 
-2. **Deepgram Account**: Get credentials from [Deepgram Console](https://console.deepgram.com/)
-   - `DEEPGRAM_API_KEY` - Your Deepgram API key (required)
+2. **Speechmatics Account**: Get credentials from [Speechmatics](https://www.speechmatics.com/)
+   - `SPEECHMATICS_API_KEY` - Your Speechmatics API key (required)
 
 3. **OpenAI Account**: Get credentials from [OpenAI Platform](https://platform.openai.com/)
    - `OPENAI_API_KEY` - Your OpenAI API key (required)
-
-4. **ElevenLabs Account**: Get credentials from [ElevenLabs](https://elevenlabs.io/)
-   - `ELEVENLABS_TTS_KEY` - Your ElevenLabs API key (required)
 
 ### Optional Environment Variables
 
@@ -40,16 +37,13 @@ Add to your `.env` file:
 AGORA_APP_ID=your_agora_app_id_here
 AGORA_APP_CERTIFICATE=your_agora_certificate_here
 
-# Deepgram (required for speech-to-text)
-DEEPGRAM_API_KEY=your_deepgram_api_key_here
+# Speechmatics (required for speech-to-text and text-to-speech)
+SPEECHMATICS_API_KEY=your_speechmatics_api_key_here
 
 # OpenAI (required for language model)
 OPENAI_API_KEY=your_openai_api_key_here
 OPENAI_MODEL=gpt-4
 OPENAI_PROXY_URL=your_proxy_url_here
-
-# ElevenLabs (required for text-to-speech)
-ELEVENLABS_TTS_KEY=your_elevenlabs_api_key_here
 
 # Optional
 WEATHERAPI_API_KEY=your_weather_api_key_here
@@ -106,11 +100,13 @@ The voice assistant is configured in `tenapp/property.json`:
             },
             {
               "name": "stt",
-              "addon": "deepgram_asr_python",
+              "addon": "speechmatics_preview_asr_python",
               "property": {
                 "params": {
-                  "api_key": "${env:DEEPGRAM_API_KEY}",
-                  "language": "en-US"
+                  "key": "${env:SPEECHMATICS_API_KEY}",
+                  "uri": "wss://preview.rt.speechmatics.com/v2/agent/smart",
+                  "language": "en",
+                  "sample_rate": 16000
                 }
               }
             },
@@ -126,12 +122,11 @@ The voice assistant is configured in `tenapp/property.json`:
             },
             {
               "name": "tts",
-              "addon": "elevenlabs_tts2_python",
+              "addon": "speechmatics_preview_tts_python",
               "property": {
                 "params": {
-                  "key": "${env:ELEVENLABS_TTS_KEY}",
-                  "model_id": "eleven_multilingual_v2",
-                  "voice_id": "pNInz6obpgDQGcFmaJgB",
+                  "api_key": "${env:SPEECHMATICS_API_KEY}",
+                  "url": "https://preview.tts.speechmatics.com/generate/jack",
                   "output_format": "pcm_16000"
                 }
               }
@@ -150,11 +145,10 @@ The voice assistant is configured in `tenapp/property.json`:
 |-----------|------|---------|-------------|
 | `AGORA_APP_ID` | string | - | Your Agora App ID (required) |
 | `AGORA_APP_CERTIFICATE` | string | - | Your Agora App Certificate (optional) |
-| `DEEPGRAM_API_KEY` | string | - | Deepgram API key (required) |
+| `SPEECHMATICS_API_KEY` | string | - | Speechmatics API key (required) |
 | `OPENAI_API_KEY` | string | - | OpenAI API key (required) |
 | `OPENAI_MODEL` | string | - | OpenAI model name (optional) |
 | `OPENAI_PROXY_URL` | string | - | Proxy URL for OpenAI API (optional) |
-| `ELEVENLABS_TTS_KEY` | string | - | ElevenLabs API key (required) |
 | `WEATHERAPI_API_KEY` | string | - | Weather API key (optional) |
 
 ## Customization
@@ -188,7 +182,6 @@ docker run --rm -it --env-file .env -p 8080:8080 -p 3000:3000 voice-assistant-ap
 ## Learn More
 
 - [Agora RTC Documentation](https://docs.agora.io/en/rtc/overview/product-overview)
-- [Deepgram API Documentation](https://developers.deepgram.com/)
+- [Speechmatics API Documentation](https://docs.speechmatics.com/)
 - [OpenAI API Documentation](https://platform.openai.com/docs)
-- [ElevenLabs API Documentation](https://docs.elevenlabs.io/)
 - [TEN Framework Documentation](https://doc.theten.ai)

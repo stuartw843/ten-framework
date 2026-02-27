@@ -4,8 +4,8 @@
     {
       "type": "system",
       "name": "ten_runtime_go",
-      "version": "0.11.48",
-      "hash": "d3bcf69707f7157f3e2cea6132534698d1fbaf8a9e7db32699a4015879a0e8e1",
+      "version": "0.11.55",
+      "hash": "5d798bde87d49f9fafafeefbf7a44ef49057809bd9dceee478f44ed0019ce093",
       "dependencies": [
         {
           "type": "system",
@@ -14,16 +14,16 @@
       ],
       "supports": [
         {
-          "os": "linux",
-          "arch": "x64"
+          "os": "mac",
+          "arch": "arm64"
         }
       ]
     },
     {
       "type": "system",
       "name": "ten_ai_base",
-      "version": "0.7.30",
-      "hash": "1608448d02897a411f6b863974fcaf12a695e0f588ceab1250e5581344dd0280",
+      "version": "0.7.35",
+      "hash": "c0559982cec45471511446cb7224b945ad614f269c9e0d3c199959bf9ede752f",
       "dependencies": [
         {
           "type": "system",
@@ -115,8 +115,8 @@
     {
       "type": "extension",
       "name": "azure_asr_python",
-      "version": "0.2.3",
-      "hash": "0c1e2e925654da96ddefd4c7ef380eb98c4face335ad5695e8378e9b70a3cedd",
+      "version": "0.2.6",
+      "hash": "b4324a8fd658ce8a153c36e3529526bcd1503f6f08631ee864ea1e1fbdfaa8e3",
       "dependencies": [
         {
           "type": "system",
@@ -149,8 +149,8 @@
     {
       "type": "extension",
       "name": "bytedance_llm_based_asr",
-      "version": "0.3.10",
-      "hash": "8832ce05b9b162569d3a1dcea9c7ba85eee0df35e27d13a6df7a462e98cd993c",
+      "version": "0.3.17",
+      "hash": "cd3f704d0f50b8f365c189c10b65cec41e65f409d005d20a0746d2eeabe82b4d",
       "dependencies": [
         {
           "type": "system",
@@ -166,8 +166,8 @@
     {
       "type": "extension",
       "name": "deepgram_asr_python",
-      "version": "0.2.2",
-      "hash": "635fa11ecbad2afcfdf43d643c23168db3077ebe3acfb862f46bffb15d082834",
+      "version": "0.3.2",
+      "hash": "1cdc274d250a58f659a8b8998d49885bb9d356373b576042e46ee701b131135c",
       "dependencies": [
         {
           "type": "system",
@@ -217,8 +217,8 @@
     {
       "type": "extension",
       "name": "openai_asr_python",
-      "version": "0.2.2",
-      "hash": "dc0d2ecf5c104c396b0539e7f915041453d007aedebd121740c5bb965fd513dc",
+      "version": "0.3.0",
+      "hash": "56374e250f4ab3d43a9a52ad22bc21317b1183c54467e4625653753ac8615b79",
       "dependencies": [
         {
           "type": "system",
@@ -234,8 +234,8 @@
     {
       "type": "extension",
       "name": "soniox_asr_python",
-      "version": "0.3.6",
-      "hash": "08507a5b6436a97bc58d59122e9b0d6d84dc9033e2c5e83ae8b41fc7d6527645",
+      "version": "0.3.11",
+      "hash": "a882d0b44f007047feb69e8e82febed6dd9fb4c2b1f035e3d3da9f02a4afb12e",
       "dependencies": [
         {
           "type": "system",
@@ -250,26 +250,9 @@
     },
     {
       "type": "extension",
-      "name": "speechmatics_asr_python",
-      "version": "0.2.5",
-      "hash": "5c9b91322f73d0ebe4b5d1e4379650b7657092e0f7c5411d061f16cf4963bf59",
-      "dependencies": [
-        {
-          "type": "system",
-          "name": "ten_runtime_python"
-        },
-        {
-          "type": "system",
-          "name": "ten_ai_base"
-        }
-      ],
-      "path": "../../../ten_packages/extension/speechmatics_asr_python"
-    },
-    {
-      "type": "extension",
       "name": "tencent_asr_python",
-      "version": "0.2.10",
-      "hash": "2757038ad2c537b4d2cb8619fb5dc0fce1d3780a3c5aa381fe18b7949236024d",
+      "version": "0.2.11",
+      "hash": "2f7eb528c6b712bdbec365c0c5f73c776dfd603e48ab1a0047317ec5ec294814",
       "dependencies": [
         {
           "type": "system",
@@ -421,8 +404,8 @@
     {
       "type": "extension",
       "name": "cartesia_tts",
-      "version": "0.6.2",
-      "hash": "17d121b4cec20fe6333ea337a59536bbf5a577fe32275345a5f50ed2ff7c8f92",
+      "version": "0.6.3",
+      "hash": "f8c8a1dd7225976b728a323f54b2b8d3246ee9fe964d3ddf206d630e316ffc78",
       "dependencies": [
         {
           "type": "system",
@@ -583,8 +566,8 @@
     {
       "type": "extension",
       "name": "openai_tts2_python",
-      "version": "0.5.1",
-      "hash": "fe3e4473196cbab079a7a6ff99282fec7259e80a57ced948bbc4b27908a3df81",
+      "version": "0.6.1",
+      "hash": "7c51a7d8562285cf6b3a62c6edb7ec06caf64d9ccadf483eb57a4e675e079f81",
       "dependencies": [
         {
           "type": "system",
@@ -634,8 +617,8 @@
     {
       "type": "extension",
       "name": "rime_tts",
-      "version": "0.4.1",
-      "hash": "e4506ae14920fdddd72962f2d525bd37bbd02feb73a6d462902fbf32ca6d5a38",
+      "version": "0.4.2",
+      "hash": "7cae56839812cbe7701c9809b8c55e1645d0c393df91ef4d2e43fe07b51b0564",
       "dependencies": [
         {
           "type": "system",
@@ -698,8 +681,8 @@
     {
       "type": "system",
       "name": "ten_runtime_python",
-      "version": "0.11.48",
-      "hash": "2521c4a3688a72bbdb4cbaf5c7322e57215032b64877e0f2f17d4805daad9b10",
+      "version": "0.11.55",
+      "hash": "53f9da160093ca3452ba5b5b4c32cc29deeb10becc27102383f0225450155423",
       "dependencies": [
         {
           "type": "system",
@@ -712,28 +695,28 @@
       ],
       "supports": [
         {
-          "os": "linux",
-          "arch": "x64"
+          "os": "mac",
+          "arch": "arm64"
         }
       ]
     },
     {
       "type": "system",
       "name": "ten_runtime",
-      "version": "0.11.48",
-      "hash": "dbc6546da55feccb3758bd39ef5339ed2ce185c7c55a171be75ae54a92a25e66",
+      "version": "0.11.55",
+      "hash": "08b171f8b2ecbc89d4d371917291d1c7f9e6f5aa37fa1d3a5294ac06dab2b194",
       "supports": [
         {
-          "os": "linux",
-          "arch": "x64"
+          "os": "mac",
+          "arch": "arm64"
         }
       ]
     },
     {
       "type": "addon_loader",
       "name": "python_addon_loader",
-      "version": "0.11.48",
-      "hash": "d8d8eab144df43b85fa9eb477cd450d3d6fd15968922e17bc423cc42761c6c73",
+      "version": "0.11.55",
+      "hash": "6b216cf8247ab12dce2eb85893d6455c12c963372b30f605a05a7351238aace5",
       "dependencies": [
         {
           "type": "system",
@@ -746,8 +729,8 @@
       ],
       "supports": [
         {
-          "os": "linux",
-          "arch": "x64"
+          "os": "mac",
+          "arch": "arm64"
         }
       ]
     }

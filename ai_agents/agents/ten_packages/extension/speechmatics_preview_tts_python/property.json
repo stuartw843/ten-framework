@@ -1,0 +1,10 @@
+{
+  "dump": false,
+  "dump_path": "./",
+  "params": {
+    "api_key": "${env:SPEECHMATICS_API_KEY|}",
+    "url": "https://preview.tts.speechmatics.com/generate/jack",
+    "output_format": "pcm_16000"
+  }
+}
+
